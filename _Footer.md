@@ -1,1 +1,1 @@
-![Twitter](https://raw.githubusercontent.com/adamedx/blog/master/assets/Twitter_Social_Icon_Rounded_Square_Color-32px.png)
+[![Twitter](https://raw.githubusercontent.com/adamedx/blog/master/assets/Twitter_Social_Icon_Rounded_Square_Color-32px.png)](https://twitter.com/adamedx)
