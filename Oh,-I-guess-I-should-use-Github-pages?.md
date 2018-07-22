@@ -1,0 +1,1 @@
+Reading the settings it seems I should use this [GitHub Pages](https://pages.github.com/) thing.
