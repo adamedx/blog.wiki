@@ -1,0 +1,1 @@
+If I have to manually add in timestamps, this may not be a great option.
