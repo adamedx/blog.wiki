@@ -1,0 +1,1 @@
+This is a wiki after all -- is it open for public edits? Maybe not the best blog platform then lol.
